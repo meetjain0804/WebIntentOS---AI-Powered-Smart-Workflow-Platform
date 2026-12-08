@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+*.db
+storage/*
+!storage/.gitkeep
+.test-postgres/
+pytest-cache-files-*/
